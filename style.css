@@ -1,0 +1,111 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.flex-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    padding: 30px;
+    border: 1px solid black;
+    background-color: #9b94b3;
+    border-radius: 6px;
+    margin-top: 16px;
+}
+
+.flex-item:hover {
+    transform: scale(1.04);
+    box-shadow: 2px 2px 4px rgb(17, 15, 16);
+}
+
+h1, .sub-title {
+    text-align: center;
+    text-decoration: underline;
+    margin: 0;
+    padding: 4px;
+}
+
+.feature-list {
+    flex-grow: 1;
+}
+
+.badge {
+    background-color: rgb(64, 233, 64);
+    color: rgb(24, 6, 2);
+    padding: 6px 12px;
+    border-radius: 4px;
+    align-self: flex-end;
+    font-size: 9px;
+    margin-bottom: 1px;
+}
+
+h2, h3, h4 {
+    margin-bottom: 2px;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+.button {
+    background-color: rgb(3, 58, 3);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    padding: 4px;
+}
+
+.button:hover {
+    background-color: rgba(5, 160, 39, 0.89);
+    transform: scale(1.02);
+    text-decoration: underline;
+}
+
+#success-box {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+
+#success-box:target {
+    display: flex;
+}
+
+.close-btn {
+    border: 1px solid black;
+    padding: 2px;
+    text-decoration: none;
+    background-color:rgb(180, 243, 180);
+    color: black; 
+    border-radius: 4px;  
+}
+
+.close-btn:hover {
+    transform: scale(1.1);
+    background-color:rgb(16, 196, 16);
+}
+
+
+.fa-solid {
+    color: rgb(3, 68, 3);
+}
+
+.feature-icon {
+   display: flex;
+   align-items: center;
+   gap: 6px;
+
+}
